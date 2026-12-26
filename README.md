@@ -1,7 +1,7 @@
 # Vayrix — Local-First Windows Voice, Screen & Visual Memory Operator
 
 **Website & Live Demo:** [vayrix-theta.vercel.app](https://vayrix-theta.vercel.app)  
-**Latest Windows Release:** [Download VayrixSetup-9.5.0.exe (73.4 MB)](https://github.com/4nnyy/vayrix/releases/download/v9.5.0/VayrixSetup-9.5.0.exe)  
+**Latest Windows Release:** [Download VayrixSetup-9.5.1.exe (73.4 MB)](https://github.com/4nnyy/vayrix/releases/download/v9.5.1/VayrixSetup-9.5.1.exe)  
 **Crafted by:** Aniket Kumar Gupta (`Annyy`)
 
 > **Releases & Issue Tracker Repository:** This repository hosts official compiled Windows releases, SHA-256 checksums, quick-start guides, and issue tracking for Vayrix. Proprietary application source code remains private.
@@ -27,14 +27,14 @@ Vayrix is engineered natively for **Windows 10 / 11 (x64)** using PySide6, Win32
 
 ---
 
-## Download & Verify (v9.5.0)
+## Download & Verify (v9.5.1)
 
-1. Download **[VayrixSetup-9.5.0.exe](https://github.com/4nnyy/vayrix/releases/download/v9.5.0/VayrixSetup-9.5.0.exe)** (`73.44 MB` · Windows 10 / 11 x64 · no admin rights required).
+1. Download **[VayrixSetup-9.5.1.exe](https://github.com/4nnyy/vayrix/releases/download/v9.5.1/VayrixSetup-9.5.1.exe)** (`73.44 MB` · Windows 10 / 11 x64 · no admin rights required).
 2. Verify SHA-256 checksum:
    ```powershell
-   Get-FileHash .\VayrixSetup-9.5.0.exe -Algorithm SHA256
+   Get-FileHash .\VayrixSetup-9.5.1.exe -Algorithm SHA256
    ```
-   Expected: `4a635480d9c92c45dc3ed0d450d52a7e60f4bba92857ec496a082067e5a306cb`
+   Expected: `a975fb19e0c94d06b4258c1c7453835042980d096ae5762e23ffe8efe2cc5fb0`
 3. **Windows SmartScreen:** Early independent releases are not yet EV code-signed. If SmartScreen prompts *"Windows protected your PC"*, verify the SHA-256 above and click **More info → Run anyway**.
 4. Read [QUICKSTART.md](./QUICKSTART.md) for zero-key setup, shortcuts (`Alt+Space`, `Alt+R`, `Alt+Shift+S`), optional free Groq/Gemini keys, and MCP setup.
 
