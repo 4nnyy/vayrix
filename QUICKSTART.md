@@ -1,14 +1,14 @@
-# Vayrix v10.0.0 — 60-Second Quickstart
+# Vayrix v10.0.1 — 60-Second Quickstart
 
 1. **Download & Verify**
-   - Download [`VayrixSetup-10.0.0.exe`](https://github.com/4nnyy/vayrix/releases/download/v10.0.0/VayrixSetup-10.0.0.exe) (`73.5 MB`).
+   - Download [`VayrixSetup-10.0.1.exe`](https://github.com/4nnyy/vayrix/releases/download/v10.0.1/VayrixSetup-10.0.1.exe) (`73.5 MB`).
    - Optional verification in PowerShell:
      ```powershell
-     (Get-FileHash .\VayrixSetup-10.0.0.exe -Algorithm SHA256).Hash.ToLower()
-     # Expected: 612564105a35f709b441c6acccf6a97f18e7ad17a3dcf0503cb7aa79f836be6b
+     (Get-FileHash .\VayrixSetup-10.0.1.exe -Algorithm SHA256).Hash.ToLower()
+     # Expected: ceb4df8699c15018090051c639b9afe5aed507eb1969c359ca9cbaea5f4d5f68
      ```
 2. **Install (No Admin Required)**
-   - Run `VayrixSetup-10.0.0.exe` (if SmartScreen appears, click **More info -> Run anyway**).
+   - Run `VayrixSetup-10.0.1.exe` (if SmartScreen appears, click **More info -> Run anyway**).
    - Future upgrades apply in **1 click** directly from the Floating Notch (`UPDATE`) or **Settings -> About -> Install vX.Y.Z**.
 3. **Start Using Immediately (Zero API Key Needed)**
    - Tap **`Alt+Space`** to open the Hybrid Command Palette, or just speak naturally.
