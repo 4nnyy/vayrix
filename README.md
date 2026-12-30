@@ -2,20 +2,20 @@
 
 > **Say it. Windows does it.** Native Windows 10/11 desktop operator that runs everyday apps, files, music, window layouts, and OCR UI clicks locally in milliseconds — with 1-click Undo, Alt+R Zero-Cloud Visual Recall, 15 local MCP tools, and 1-click SHA-256 auto-updates.
 
-**Live Showcase:** [vayrix-theta.vercel.app](https://vayrix-theta.vercel.app) · **Latest Release:** [`v10.0.0`](https://github.com/4nnyy/vayrix/releases/tag/v10.0.0)
+**Live Showcase:** [vayrix-theta.vercel.app](https://vayrix-theta.vercel.app) · **Latest Release:** [`v10.0.1`](https://github.com/4nnyy/vayrix/releases/tag/v10.0.1)
 
 ---
 
 ## Download (Windows 10 / 11 x64)
 
-- **Installer:** [`VayrixSetup-10.0.0.exe`](https://github.com/4nnyy/vayrix/releases/download/v10.0.0/VayrixSetup-10.0.0.exe) (`73.5 MB`, per-user, no admin rights required)
-- **SHA-256:** `612564105a35f709b441c6acccf6a97f18e7ad17a3dcf0503cb7aa79f836be6b`
+- **Installer:** [`VayrixSetup-10.0.1.exe`](https://github.com/4nnyy/vayrix/releases/download/v10.0.1/VayrixSetup-10.0.1.exe) (`73.5 MB`, per-user, no admin rights required)
+- **SHA-256:** `ceb4df8699c15018090051c639b9afe5aed507eb1969c359ca9cbaea5f4d5f68`
 
-> **Windows SmartScreen Notice:** Early independent releases are not yet EV code-signed. Verify the SHA-256 checksum above (`certutil -hashfile VayrixSetup-10.0.0.exe SHA256`), then click **More info -> Run anyway**.
+> **Windows SmartScreen Notice:** Early independent releases are not yet EV code-signed. Verify the SHA-256 checksum above (`certutil -hashfile VayrixSetup-10.0.1.exe SHA256`), then click **More info -> Run anyway**.
 
 ---
 
-## Key Capabilities (v10.0.0)
+## Key Capabilities (v10.0.1)
 
 - **1-Click Seamless Auto-Updates:** Checks GitHub Releases automatically, verifies SHA-256 in constant time, and upgrades silently in-place while preserving settings, DPAPI keys, and playbooks.
 - **Instant `<25 ms` Universal App Indexer:** Caches all Win32 and Microsoft Store UWP StartApps in RAM on boot — zero PowerShell cold-start delay.
